@@ -28,7 +28,7 @@
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
-                android:resource="@xml/bcv_widget_info" />
+                android:resource="@xml/widget_bcv_info" />
         </receiver>
 
     </application>
